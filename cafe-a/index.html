@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>喫茶とねりこ｜こだわりの自家焙煎コーヒー</title>
+<style>
+  :root{
+    --brown:#4a3428; --cream:#faf6ef; --accent:#b98a4e; --ink:#332920; --sub:#8a7a6b;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;color:var(--ink);background:var(--cream);line-height:1.9;}
+  .wrap{max-width:680px;margin:0 auto;padding:0 24px;}
+  section{padding:72px 0;}
+  h2{font-size:1.5rem;text-align:center;margin-bottom:40px;color:var(--brown);letter-spacing:.15em;}
+  h2::after{content:"";display:block;width:36px;height:2px;background:var(--accent);margin:14px auto 0;}
+  /* hero */
+  .hero{background:linear-gradient(160deg,#3b2b20 0%,#5a4232 60%,#7a5c42 100%);color:#f5eee3;text-align:center;padding:110px 24px 90px;}
+  .hero .logo{font-size:.95rem;letter-spacing:.4em;opacity:.85;margin-bottom:28px;}
+  .hero h1{font-size:1.9rem;font-weight:600;letter-spacing:.12em;line-height:1.8;margin-bottom:18px;}
+  .hero p{font-size:1rem;opacity:.9;margin-bottom:40px;}
+  .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:16px 44px;border-radius:999px;font-size:1rem;letter-spacing:.1em;}
+  .photo{background:linear-gradient(135deg,#d9c6ad,#bfa787);border-radius:8px;height:220px;display:flex;align-items:center;justify-content:center;color:#7a6650;font-size:.85rem;letter-spacing:.1em;margin:0 auto;}
+  /* menu */
+  .menu-item{display:flex;gap:20px;align-items:center;margin-bottom:28px;}
+  .menu-item .photo{width:110px;height:110px;flex-shrink:0;border-radius:8px;}
+  .menu-item h3{font-size:1.05rem;color:var(--brown);margin-bottom:6px;}
+  .menu-item p{font-size:.9rem;color:var(--sub);}
+  .price{color:var(--accent);font-size:.95rem;margin-top:4px;}
+  /* features */
+  .feature{margin-bottom:36px;text-align:center;}
+  .feature h3{font-size:1.05rem;color:var(--brown);margin:16px 0 10px;}
+  .feature p{font-size:.92rem;color:var(--sub);text-align:left;}
+  /* voice */
+  .voice{background:#fff;border:1px solid #e8dfd2;border-radius:8px;padding:24px;margin-bottom:20px;font-size:.92rem;}
+  .voice .name{color:var(--sub);font-size:.8rem;margin-top:10px;text-align:right;}
+  /* info */
+  table{width:100%;border-collapse:collapse;font-size:.92rem;}
+  th,td{padding:14px 10px;border-bottom:1px solid #e4dacb;text-align:left;vertical-align:top;}
+  th{width:32%;color:var(--sub);font-weight:normal;white-space:nowrap;}
+  /* footer cta */
+  .cta{background:var(--brown);color:#f5eee3;text-align:center;padding:80px 24px;}
+  .cta h2{color:#f5eee3;}
+  footer{text-align:center;font-size:.75rem;color:#9a8b7a;padding:28px;background:#efe8db;}
+  @media(max-width:480px){ .hero h1{font-size:1.5rem;} section{padding:56px 0;} }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="logo">― 喫茶とねりこ ―</div>
+  <h1>こだわりの自家焙煎コーヒーと<br>癒しの空間</h1>
+  <p>厳選した豆と手作りスイーツで、皆様のお越しをお待ちしております。</p>
+  <a class="btn" href="#info">お問い合わせはこちら</a>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>当店について</h2>
+    <div class="photo" style="margin-bottom:28px;">［写真：店内の様子］</div>
+    <p>喫茶とねりこは、地域の皆様に愛されるアットホームな喫茶店です。店主が一杯一杯心を込めてお淹れするコーヒーと、落ち着いた雰囲気の店内で、ゆったりとした時間をお過ごしいただけます。豆の仕入れから焙煎まで、すべてにこだわっています。</p>
+  </div>
+</section>
+
+<section style="background:#f3ecdf;">
+  <div class="wrap">
+    <h2>メニュー</h2>
+    <div class="menu-item">
+      <div class="photo">［写真］</div>
+      <div>
+        <h3>自家焙煎ブレンドコーヒー</h3>
+        <p>厳選した豆を店内で焙煎した、当店自慢の一杯です。</p>
+        <div class="price">550円</div>
+      </div>
+    </div>
+    <div class="menu-item">
+      <div class="photo">［写真］</div>
+      <div>
+        <h3>手作りプリン</h3>
+        <p>昔ながらの製法で作った、なめらかで優しい味わいのプリンです。</p>
+        <div class="price">480円</div>
+      </div>
+    </div>
+    <div class="menu-item">
+      <div class="photo">［写真］</div>
+      <div>
+        <h3>季節のケーキセット</h3>
+        <p>季節のフルーツを使用したケーキとお好きなドリンクのセットです。</p>
+        <div class="price">980円</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>当店のこだわり</h2>
+    <div class="feature">
+      <div class="photo">［写真：焙煎機］</div>
+      <h3>1. 自家焙煎の新鮮な豆</h3>
+      <p>店内の焙煎機で定期的に焙煎を行い、常に新鮮な状態のコーヒー豆を使用しています。</p>
+    </div>
+    <div class="feature">
+      <div class="photo">［写真：店内］</div>
+      <h3>2. 落ち着いた店内空間</h3>
+      <p>木の温もりを感じるインテリアで統一した、リラックスできる空間づくりを心がけています。</p>
+    </div>
+    <div class="feature">
+      <div class="photo">［写真：スイーツ］</div>
+      <h3>3. 手作りにこだわったスイーツ</h3>
+      <p>スイーツはすべて店内で手作り。素材にもこだわり、安心してお召し上がりいただけます。</p>
+    </div>
+  </div>
+</section>
+
+<section style="background:#f3ecdf;">
+  <div class="wrap">
+    <h2>お客様の声</h2>
+    <div class="voice">
+      コーヒーがとても美味しかったです。店内も落ち着いていて、素敵なお店だと思います。
+      <div class="name">40代 女性</div>
+    </div>
+    <div class="voice">
+      プリンが絶品でした。また利用したいと思います。
+      <div class="name">30代 女性</div>
+    </div>
+  </div>
+</section>
+
+<section id="info">
+  <div class="wrap">
+    <h2>店舗情報</h2>
+    <table>
+      <tr><th>店名</th><td>喫茶とねりこ</td></tr>
+      <tr><th>住所</th><td>◯◯県◯◯市◯◯町1-2-3</td></tr>
+      <tr><th>営業時間</th><td>10:00〜18:00</td></tr>
+      <tr><th>定休日</th><td>水曜日</td></tr>
+      <tr><th>お支払い</th><td>現金・各種キャッシュレス対応</td></tr>
+    </table>
+  </div>
+</section>
+
+<div class="cta">
+  <h2>皆様のお越しをお待ちしております</h2>
+  <p style="margin-bottom:36px;font-size:.95rem;">ご不明な点はお気軽にお問い合わせください。</p>
+  <a class="btn" href="#">お問い合わせはこちら</a>
+</div>
+
+<footer>制作サンプル（架空の店舗です）／比較デモA: 一般的なAI生成コピー</footer>
+
+</body>
+</html>
