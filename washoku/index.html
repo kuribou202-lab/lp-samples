@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>割烹 灯庵｜静かに、うまいものを食べる夜を。カウンター八席の割烹</title>
+<style>
+  :root{
+    --sumi:#20242b; --ai:#2f4b63; --shu:#a63b32; --kinari:#f6f1e4; --ink:#2b2620; --sub:#6f6558;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;color:var(--ink);background:var(--kinari);line-height:1.9;}
+  .wrap{max-width:680px;margin:0 auto;padding:0 24px;}
+  section{padding:72px 0;}
+  h2{font-size:1.5rem;text-align:center;margin-bottom:40px;color:var(--sumi);letter-spacing:.15em;}
+  h2::after{content:"";display:block;width:36px;height:2px;background:var(--shu);margin:14px auto 0;}
+  .hero{background:linear-gradient(160deg,#1c2127 0%,#263241 55%,#37485c 100%);color:var(--kinari);text-align:center;padding:110px 24px 90px;}
+  .hero .logo{font-size:.95rem;letter-spacing:.4em;opacity:.85;margin-bottom:28px;}
+  .hero h1{font-size:1.75rem;font-weight:600;letter-spacing:.1em;line-height:1.85;margin-bottom:18px;}
+  .hero p{font-size:1rem;opacity:.9;margin-bottom:40px;}
+  .btn{display:inline-block;background:var(--shu);color:#fff;text-decoration:none;padding:16px 44px;border-radius:999px;font-size:1rem;letter-spacing:.1em;}
+  .btn-note{display:block;font-size:.8rem;opacity:.75;margin-top:12px;}
+  .photo{background:linear-gradient(135deg,#aab9c2,#5f7885);border-radius:6px;height:220px;display:flex;align-items:center;justify-content:center;color:#eef2f4;font-size:.85rem;letter-spacing:.1em;margin:0 auto;}
+  .menu-item{display:flex;gap:20px;align-items:center;margin-bottom:28px;}
+  .menu-item .photo{width:110px;height:110px;flex-shrink:0;border-radius:6px;}
+  .menu-item h3{font-size:1.05rem;color:var(--sumi);margin-bottom:6px;}
+  .menu-item p{font-size:.9rem;color:var(--sub);}
+  .price{color:var(--shu);font-size:.95rem;margin-top:4px;}
+  .feature{margin-bottom:36px;text-align:center;}
+  .feature h3{font-size:1.05rem;color:var(--sumi);margin:16px 0 10px;}
+  .feature p{font-size:.92rem;color:var(--sub);text-align:left;}
+  .voice{background:#fff;border:1px solid #dfe0d8;border-radius:6px;padding:24px;margin-bottom:20px;font-size:.92rem;}
+  .voice .name{color:var(--sub);font-size:.8rem;margin-top:10px;text-align:right;}
+  table{width:100%;border-collapse:collapse;font-size:.92rem;}
+  th,td{padding:14px 10px;border-bottom:1px solid #ddd9cb;text-align:left;vertical-align:top;}
+  th{width:32%;color:var(--sub);font-weight:normal;white-space:nowrap;}
+  .cta{background:var(--sumi);color:var(--kinari);text-align:center;padding:80px 24px;}
+  .cta h2{color:var(--kinari);}
+  .empathy li{list-style:none;background:#fff;border:1px solid #dfe0d8;border-radius:6px;padding:16px 20px;margin-bottom:12px;font-size:.95rem;}
+  .empathy li::before{content:"☑ ";color:var(--shu);}
+  .turn{text-align:center;margin-top:28px;font-size:1.05rem;color:var(--sumi);}
+  footer{text-align:center;font-size:.75rem;color:#948b7a;padding:28px;background:#e3ded0;}
+  @media(max-width:480px){ .hero h1{font-size:1.4rem;} section{padding:56px 0;} .menu-item{flex-direction:column;align-items:flex-start;} .menu-item .photo{width:100%;height:180px;} }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="logo">― 割烹 灯庵 ―</div>
+  <h1>大きな声も、堅苦しい作法もいらない。<br>静かに、うまいものを食べる夜を。</h1>
+  <p>その日の市場で仕入れた魚だけを、板前ひとりが仕立てます。<br>カウンター八席と、個室ふたつだけの店です。</p>
+  <a class="btn" href="#access">今月の空席を見る</a>
+  <span class="btn-note">予約は前日まで。まずは空いている日だけでも。</span>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>こんな夜、選び方に迷っていませんか</h2>
+    <ul class="empathy">
+      <li>接待で店を任されたが、気づけばいつも同じチェーンの個室になっている</li>
+      <li>記念日に和食を選びたいが、堅苦しい作法が不安で足が向かない</li>
+      <li>「美味しかった」で終わらず、料理や酒の話ができる店を探している</li>
+    </ul>
+    <p class="turn">灯庵は、そのためにカウンターだけを残した八席の割烹です。</p>
+  </div>
+</section>
+
+<section style="background:#efeadb;">
+  <div class="wrap">
+    <h2>まず、ここから選べます</h2>
+    <div class="menu-item">
+      <div class="photo">［写真］</div>
+      <div>
+        <h3>昼のうるめ膳</h3>
+        <p>初めての方は、まず昼から。夜のコースより気負わず、板前の仕事ぶりを覗ける膳です。</p>
+        <div class="price">2,600円</div>
+      </div>
+    </div>
+    <div class="menu-item">
+      <div class="photo">［写真］</div>
+      <div>
+        <h3>おまかせ八寸コース</h3>
+        <p>迷ったらこれを。品数と量は、板前と相談しながら決められる、一番選ばれている夜のコースです。</p>
+        <div class="price">12,000円</div>
+      </div>
+    </div>
+    <div class="menu-item">
+      <div class="photo">［写真］</div>
+      <div>
+        <h3>個室コース（4名まで）</h3>
+        <p>接待や記念日は、個室で。話の内容を気にせず、料理の説明もゆっくり聞いていただけます。</p>
+        <div class="price">18,000円〜</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>静かに、うまい理由</h2>
+    <div class="feature">
+      <div class="photo">［写真：市場での仕入れ］</div>
+      <h3>1. 仕入れは、その日の朝だけ</h3>
+      <p>毎朝6時、板前自身が卸市場へ足を運び、その日にある魚だけを仕入れます。品書きに「本日の魚」と書くのは、仕入れを終えた9時過ぎです。同じ刺身が2日と続かない代わりに、旬がいちばん乗っている状態でお出しできます。</p>
+    </div>
+    <div class="feature">
+      <div class="photo">［写真：出汁を引く様子］</div>
+      <h3>2. 出汁は、毎朝ひとつだけ</h3>
+      <p>毎朝7時、昆布と鰹節から一番出汁をとります。汁物も煮物も、この一種類の出汁で仕上げるので、味の芯がぶれません。飲み口の最後に、嫌な塩気が残りません。</p>
+    </div>
+    <div class="feature">
+      <div class="photo">［写真：煮物の鍋］</div>
+      <h3>3. 煮物は、注文を受けてから</h3>
+      <p>里芋や大根の炊き合わせは、注文が入ってから火にかけます。お出しするまでに20分ほどいただく日もありますが、冷めた煮物を出すことはありません。</p>
+    </div>
+  </div>
+</section>
+
+<section style="background:#efeadb;">
+  <div class="wrap">
+    <h2>お客様の声</h2>
+    <div class="voice">
+      正直、カウンターだけの店は緊張すると思っていました。実際は、板前さんが仕込みの手を止めずに話しかけてくれる程度で、無理に会話を続けなくていいのが気楽でした。
+      <div class="name">50代 男性・接待利用</div>
+    </div>
+    <div class="voice">
+      接待で八寸コースを頼みましたが、品数が多く、取引先の方にも喜んでいただけました。量の心配はいりませんでした。
+      <div class="name">40代 男性・接待で利用</div>
+    </div>
+    <div class="voice">
+      結婚記念日に個室を使いました。堅苦しい作法を心配していましたが、「気楽にどうぞ」と言っていただけて、料理の話をゆっくりできました。
+      <div class="name">50代 女性・記念日利用</div>
+    </div>
+  </div>
+</section>
+
+<section id="access">
+  <div class="wrap">
+    <h2>店舗情報</h2>
+    <table>
+      <tr><th>店名</th><td>割烹 灯庵（とうあん）</td></tr>
+      <tr><th>住所</th><td>◯◯県◯◯市◯◯町2-4-1（◯◯駅 南口から徒歩6分。路地の奥、掛け行灯が目印です）</td></tr>
+      <tr><th>営業時間</th><td>昼 11:30〜14:00（L.O.13:30）／夜 18:00〜23:00（二部制・18:00／20:30）</td></tr>
+      <tr><th>定休日</th><td>日曜・第3月曜</td></tr>
+      <tr><th>席</th><td>カウンター8席、個室2室（4名用×2）</td></tr>
+      <tr><th>予約</th><td>前日までにお願いします（個室は3日前まで）。1日最大10組ほどのご案内で、金・土は埋まりやすい曜日です。</td></tr>
+      <tr><th>お支払い</th><td>現金・クレジットカード・電子マネー対応</td></tr>
+    </table>
+  </div>
+</section>
+
+<div class="cta">
+  <h2>次に大切な夜をお任せいただくなら、<br>いつにしますか</h2>
+  <p style="margin-bottom:36px;font-size:.95rem;">接待利用は全体の4割ほど。堅苦しい作法はいりません。<br>まずは空いている日だけ、確かめてみてください。</p>
+  <a class="btn" href="#">LINEで空席を確認する</a>
+</div>
+
+<footer>制作サンプル（架空の店舗です）／和食：割烹 灯庵</footer>
+
+</body>
+</html>

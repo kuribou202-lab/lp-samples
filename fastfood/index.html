@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>からあげ専門店 サクとり｜並ばずに、揚げたてを持ち帰る</title>
+<style>
+  :root{
+    --red:#e8412a; --orange:#ff8f1f; --yellow:#ffcd3c; --dark:#2c1810; --cream:#fff8ef; --sub:#7c6a5c;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;color:var(--dark);background:var(--cream);line-height:1.85;}
+  .wrap{max-width:680px;margin:0 auto;padding:0 24px;}
+  section{padding:64px 0;}
+  h2{font-size:1.4rem;font-weight:800;text-align:center;margin-bottom:36px;color:var(--dark);letter-spacing:.06em;}
+  h2::after{content:"";display:block;width:40px;height:4px;background:var(--red);border-radius:2px;margin:14px auto 0;}
+  .hero{background:linear-gradient(135deg,var(--red) 0%,var(--orange) 55%,var(--yellow) 100%);color:#fff;text-align:center;padding:96px 24px 80px;}
+  .hero .logo{font-size:.9rem;letter-spacing:.3em;opacity:.9;margin-bottom:24px;font-weight:700;}
+  .hero h1{font-size:2rem;font-weight:800;letter-spacing:.03em;line-height:1.6;margin-bottom:20px;text-shadow:0 2px 8px rgba(0,0,0,.15);}
+  .hero p{font-size:1rem;opacity:.95;margin-bottom:36px;font-weight:500;}
+  .btn{display:inline-block;background:var(--dark);color:#fff;text-decoration:none;padding:17px 40px;border-radius:999px;font-size:1rem;font-weight:700;letter-spacing:.05em;box-shadow:0 6px 16px rgba(0,0,0,.2);}
+  .btn-note{display:block;font-size:.8rem;opacity:.9;margin-top:14px;font-weight:500;}
+  .photo{background:linear-gradient(135deg,#ffd9a0,#ffb347);border-radius:12px;height:200px;display:flex;align-items:center;justify-content:center;color:#8a4a1a;font-size:.85rem;font-weight:700;letter-spacing:.05em;margin:0 auto;}
+  .menu-item{display:flex;gap:18px;align-items:center;margin-bottom:26px;background:#fff;border-radius:14px;padding:16px;box-shadow:0 2px 10px rgba(44,24,16,.06);}
+  .menu-item .photo{width:100px;height:100px;flex-shrink:0;border-radius:10px;font-size:.75rem;}
+  .menu-item h3{font-size:1.05rem;font-weight:800;color:var(--dark);margin-bottom:6px;}
+  .menu-item p{font-size:.88rem;color:var(--sub);}
+  .badge{display:inline-block;background:var(--red);color:#fff;font-size:.7rem;font-weight:700;padding:3px 10px;border-radius:999px;margin-bottom:8px;letter-spacing:.05em;}
+  .price{color:var(--red);font-size:.92rem;font-weight:700;margin-top:6px;}
+  .feature{margin-bottom:32px;}
+  .feature h3{font-size:1.05rem;font-weight:800;color:var(--dark);margin:14px 0 8px;}
+  .feature p{font-size:.9rem;color:var(--sub);}
+  .voice{background:#fff;border:2px solid #ffe3bd;border-radius:14px;padding:22px;margin-bottom:18px;font-size:.9rem;}
+  .voice .name{color:var(--sub);font-size:.78rem;margin-top:12px;text-align:right;font-weight:700;}
+  table{width:100%;border-collapse:collapse;font-size:.9rem;}
+  th,td{padding:14px 10px;border-bottom:2px solid #ffe3bd;text-align:left;vertical-align:top;}
+  th{width:28%;color:var(--sub);font-weight:700;white-space:nowrap;}
+  .cta{background:linear-gradient(135deg,var(--dark) 0%,#4a2a18 100%);color:#fff8ef;text-align:center;padding:76px 24px;}
+  .cta h2{color:#fff8ef;}
+  .cta h2::after{background:var(--yellow);}
+  .empathy li{list-style:none;background:#fff;border:2px solid #ffe3bd;border-radius:12px;padding:16px 20px;margin-bottom:12px;font-size:.94rem;}
+  .empathy li::before{content:"◎ ";color:var(--red);font-weight:700;}
+  .turn{text-align:center;margin-top:26px;font-size:1.05rem;font-weight:700;color:var(--dark);}
+  footer{text-align:center;font-size:.72rem;color:#a08a76;padding:26px;background:#fff1de;}
+  @media(max-width:480px){ .hero h1{font-size:1.5rem;} section{padding:52px 0;} .menu-item{flex-direction:column;align-items:flex-start;} .menu-item .photo{width:100%;height:150px;} }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="logo">― からあげ専門店 サクとり ―</div>
+  <h1>小腹は空いた。<br>並ぶ時間は、ない。</h1>
+  <p>注文はLINEで先に。<br>着いたときには、もう揚げたてがカゴの中に。</p>
+  <a class="btn" href="#order">LINEで事前注文する</a>
+  <span class="btn-note">揚げ場は1台だけ。ピーク時間は、先に注文しておくのが正解です。</span>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>こんな10分、ありませんか</h2>
+    <ul class="empathy">
+      <li>塾のお迎えまであと15分。コンビニ以外で、ちゃんとしたものを渡したい</li>
+      <li>ランチの行列に並んだら、休憩時間が終わってしまう</li>
+      <li>テイクアウトのから揚げ、家に着く頃には衣がふにゃっとしている</li>
+    </ul>
+    <p class="turn">サクとりは、「待ち時間」をなくすために作った、から揚げ専門店です。</p>
+  </div>
+</section>
+
+<section style="background:#fff1de;">
+  <div class="wrap">
+    <h2>初めてなら、これを5個から</h2>
+    <div class="menu-item">
+      <div class="photo">［写真：塩からあげ］</div>
+      <div>
+        <span class="badge">迷ったらこれ</span>
+        <h3>塩からあげ</h3>
+        <p>だしと塩だけの下味で、鶏そのものの旨味で選んだ一品。初めての方が最初に頼まれるのは、たいていこれです。</p>
+        <div class="price">5個入り 480円</div>
+      </div>
+    </div>
+    <div class="menu-item">
+      <div class="photo">［写真：旨だれ］</div>
+      <div>
+        <h3>旨だれからあげ</h3>
+        <p>塾帰りの子どもたちに、一番よく選ばれている味です。甘辛のたれは、ごはんにもよく合います。</p>
+        <div class="price">5個入り 520円</div>
+      </div>
+    </div>
+    <div class="menu-item">
+      <div class="photo">［写真：レモン］</div>
+      <div>
+        <h3>ピリ辛レモンからあげ</h3>
+        <p>受け取り直前にレモンを一絞り。皮ごと搾るので、香りが飛ぶ前にお渡しします。会社員のお客様に人気です。</p>
+        <div class="price">5個入り 520円</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>揚げたてが、冷めても美味しい理由</h2>
+    <div class="feature">
+      <div class="photo">［写真：カット作業］</div>
+      <h3>1. 注文が入ってから、鶏もも肉をカットします</h3>
+      <p>ブロックのまま冷蔵しておいたもも肉を、注文ごとに一口大に切り分けます。切り口から肉汁がにじんだ状態のまま油へ。冷凍のすり身とは、断面がちがいます。</p>
+    </div>
+    <div class="feature">
+      <div class="photo">［写真：二度揚げ］</div>
+      <h3>2. 二度揚げで、水分と油を飛ばします</h3>
+      <p>160度で下揚げしたあと、190度でもう一度。揚げたては油を切るだけでなく、5分置いてから袋詰めします。塾帰りのカバンの中で30分経っても、衣がべたつかないのはこのためです。</p>
+    </div>
+    <div class="feature">
+      <div class="photo">［写真：揚げ場］</div>
+      <h3>3. 揚げ場は1台。だから事前注文がスムーズです</h3>
+      <p>二度揚げにこだわった分、同時に揚げられる数には限りがあります。ピーク時間（12:00〜13:00、17:00〜19:00）は、待ち時間が20分前後になることも。LINEで先に注文しておけば、その待ち時間をまるごとスキップできます。</p>
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff1de;">
+  <div class="wrap">
+    <h2>お客様の声</h2>
+    <div class="voice">
+      グラム売りだと量がわからなくて不安でした。「お子さんなら5個入りで足りますよ」と言われてから、迷わず注文できています。
+      <div class="name">40代 女性・塾の日は週2回</div>
+    </div>
+    <div class="voice">
+      揚げたてを買っても、家に着く頃には冷めているものだと思っていました。二度揚げのおかげか、帰ってもサクッとしています。
+      <div class="name">30代 男性・平日ほぼ毎日</div>
+    </div>
+  </div>
+</section>
+
+<section id="order">
+  <div class="wrap">
+    <h2>店舗情報</h2>
+    <table>
+      <tr><th>店名</th><td>からあげ専門店 サクとり</td></tr>
+      <tr><th>住所</th><td>◯◯県◯◯市◯◯町2-4-1（◯◯駅 南口から徒歩3分。コインパーキングの裏です）</td></tr>
+      <tr><th>営業時間</th><td>11:00〜20:00（空いているのは15時前後。ピークは12:00〜13:00・17:00〜19:00）</td></tr>
+      <tr><th>定休日</th><td>火曜日</td></tr>
+      <tr><th>揚げ場</th><td>1台のみ（同時に対応できる目安は5組まで。事前注文がおすすめです）</td></tr>
+      <tr><th>お支払い</th><td>現金・各種キャッシュレス対応</td></tr>
+    </table>
+  </div>
+</section>
+
+<div class="cta">
+  <h2>揚げたてを、待たずに持ち帰る。</h2>
+  <p style="margin-bottom:32px;font-size:.95rem;">LINEで先に注文するだけ。受け取り時間はこちらで選べます。<br>ピーク時間でも、並びません。</p>
+  <a class="btn" href="#">LINEで事前注文する</a>
+  <span class="btn-note">受け取りは3分ほど。揚げ場は1台だけなので、先に注文しておくと確実です。</span>
+</div>
+
+<footer>制作サンプル（架空の店舗です）／ファストフード系LPサンプル：からあげ専門店 サクとり　※デザイン構成は比較デモB（喫茶とねりこ）を踏襲し、業態に合わせて配色・トーンを変更しています。</footer>
+
+</body>
+</html>
